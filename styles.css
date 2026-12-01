@@ -226,6 +226,8 @@ input:focus,select:focus,textarea:focus{border-bottom-color:var(--ivory)}
 
 @media(max-width:900px){
   .agents-work-grid{grid-template-columns:1fr;gap:36px}
+  .agents-work-frame{aspect-ratio:auto}
+  .agents-work-frame img{height:auto}
   .impact-row,
   .impact-7-5,
   .impact-5-7,
@@ -262,8 +264,6 @@ input:focus,select:focus,textarea:focus{border-bottom-color:var(--ivory)}
   .page-hero h1{font-size:3.4rem;line-height:.96}
   .btn{width:100%;min-height:48px}
   .actions{width:100%}
-  .agents-work-frame{aspect-ratio:auto}
-  .agents-work-frame img{height:auto}
 }
 
 /* Preserve source proportions when gallery and About photos scale down. */
@@ -271,6 +271,31 @@ input:focus,select:focus,textarea:focus{border-bottom-color:var(--ivory)}
 .about-photo img{
   height:auto;
   object-fit:contain;
+}
+
+/* The Portfolio uses its own gallery markup, not the legacy .portfolio-grid. */
+.portfolio-wide-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:clamp(24px,4vw,56px);
+  align-items:start;
+}
+.portfolio-wide-grid .pw{margin:0;min-width:0}
+.portfolio-wide-grid .pw img{width:100%}
+.portfolio-wide-grid .pw figcaption{
+  padding-top:10px;
+  font-size:.75rem;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  color:var(--muted);
+}
+.portfolio-wide-grid .bronde-final{
+  grid-column:1/-1;
+  width:min(100%,600px);
+  justify-self:center;
+}
+@media(max-width:600px){
+  .portfolio-wide-grid{grid-template-columns:minmax(0,1fr)}
 }
 
 /* Specialty pages and mobile booking */

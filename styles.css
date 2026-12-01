@@ -49,6 +49,7 @@ h3{font-size:clamp(1.45rem,2vw,2rem);line-height:1.05}
 .section-head{display:grid;grid-template-columns:.44fr 1fr;gap:64px;align-items:start;margin-bottom:58px}
 .section-head p{margin:0;max-width:690px;font-size:1.08rem;color:var(--muted)}
 .footer{padding:30px 4vw;display:flex;justify-content:space-between;gap:20px;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;border-top:1px solid var(--line);background:var(--charcoal);color:var(--muted-2)}
+.footer a[href="agents.html"]{display:inline-block;margin-top:.4rem;text-decoration:underline;text-underline-offset:.2em}
 
 /* HOME */
 .home-hero{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);background:var(--charcoal);color:var(--ivory);min-height:850px}
@@ -119,6 +120,8 @@ h3{font-size:clamp(1.45rem,2vw,2rem);line-height:1.05}
 .agent-hero{display:grid;grid-template-columns:.92fr 1.08fr;background:var(--charcoal);color:var(--ivory)}
 .agent-copy{padding:100px 7vw;display:flex;justify-content:center;flex-direction:column}
 .agent-copy .lead{color:var(--muted)}
+.agent-copy .representation-title{font-size:clamp(2.35rem,4.3vw,5.25rem)}
+#representation-inquiry{scroll-margin-top:5rem}
 .agent-media{display:flex;background:var(--charcoal-2)}
 .agent-media img{width:100%;height:100%;object-fit:contain;background:var(--charcoal-2)}
 .credentials{display:grid;grid-template-columns:repeat(2,1fr);border-top:1px solid var(--line)}

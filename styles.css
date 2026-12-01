@@ -16,7 +16,8 @@
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--charcoal);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.56;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
-img{display:block;max-width:100%}
+/* Scale photos proportionally unless they sit inside a fitted display frame. */
+img{display:block;max-width:100%;height:auto}
 button,input,select,textarea{font:inherit}
 .wrap{width:min(1180px,92vw);margin:0 auto}
 .nav{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:18px 4vw;border-bottom:1px solid var(--line);background:rgba(15,15,14,.96);backdrop-filter:blur(14px)}
@@ -300,12 +301,14 @@ input:focus,select:focus,textarea:focus{border-bottom-color:var(--ivory)}
 .specialty-photo{margin:0;min-width:0}
 .specialty-photo img{width:auto;height:auto;max-height:570px;margin:0 auto;object-fit:contain}
 .specialty-photo figcaption{margin-top:.6rem;color:var(--muted);font-size:.86rem;text-align:center}
+.guide-photo{margin:0 0 1.25rem}
+.guide-photo img{width:100%;height:auto}
 .specialty-details{align-items:start}
 .specialty-aside{background:var(--charcoal-2);border:1px solid var(--line);padding:clamp(18px,4vw,36px);min-width:0}
 .specialty-aside h2{font-size:clamp(1.75rem,3vw,2.75rem)}
 .specialty-aside .note{margin:12px 0 18px}
 .specialty-prices{font-size:1.02rem;line-height:1.7;color:var(--ivory)}
-.specialty-copy p a,.bio-copy p a,.visit-note a,.booking-band p a,.pw figcaption a{color:var(--ivory);text-decoration:underline;text-underline-offset:.2em}
+.specialty-copy p a,.specialty-aside p a,.bio-copy p a,.visit-note a,.booking-band p a,.pw figcaption a{color:var(--ivory);text-decoration:underline;text-underline-offset:.2em}
 .specialty-faq details{border-bottom:1px solid var(--line);padding:.25rem 0;color:var(--muted)}
 .specialty-faq details:first-of-type{margin-top:1rem;border-top:1px solid var(--line)}
 .specialty-faq summary{padding:.8rem 0;cursor:pointer;color:var(--ivory)}
